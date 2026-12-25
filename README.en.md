@@ -1,4 +1,9 @@
-# Effatá
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="imagens/logo-escuro.svg">
+    <img src="imagens/logo.svg" alt="Effatá" width="360">
+  </picture>
+</h1>
 
 *Open the ears, open the voices.*
 

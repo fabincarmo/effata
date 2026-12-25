@@ -1,4 +1,9 @@
-# Effatá
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="imagens/logo-escuro.svg">
+    <img src="imagens/logo.svg" alt="Effatá" width="360">
+  </picture>
+</h1>
 
 *Abre os ouvidos, abre as vozes.*
 
@@ -91,7 +96,7 @@ Padrões e escolha dos ouvidos ficam em `config.toml`. **Em corais, onde ningué
 | `saida/MÚSICA/` | Partitura, áudios e relatório |
 | `motor/` | O programa |
 | `ajudantes/` | Os scripts que chamam cada modelo |
-| `imagens/` | Figuras deste texto |
+| `imagens/` | Logo e figuras deste texto |
 
 Por dentro do `motor/`, para quem for mexer no código:
 
