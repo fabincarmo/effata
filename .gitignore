@@ -1,0 +1,6 @@
+# músicas e resultados são seus: não vão para o GitHub
+musicas/*
+!musicas/exemplo.mp3
+saida/
+__pycache__/
+*.pyc

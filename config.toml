@@ -1,0 +1,29 @@
+# Configuração do Effatá. As opções do comando valem mais do que este arquivo.
+
+# Quantas vozes: "auto" (conta até 4), "3", "4", ou a formação: "SATB", "SAB", "SSA", "TTBB"...
+vozes = "auto"
+# Compasso mais comum nas suas músicas
+compasso = "4/4"
+# Menor figura do ritmo: "auto", "8" (colcheia, mais limpo) ou "16" (semicolcheia)
+menor_nota = "auto"
+# Escrever os acordes cifrados em cima da partitura
+cifras = true
+# Gerar também a partitura em PDF (usa o seu MuseScore)
+pdf = true
+# Caminho do MuseScore, só se ele não for encontrado sozinho
+musescore = ""
+
+# Os três ouvidos. O Basic Pitch está sempre ligado.
+[ouvidos]
+muscriptor = true
+vespa = true
+# "auto" tenta o grande e desce para o médio se não couber na placa. Ou: "large", "medium", "small"
+modelo_muscriptor = "auto"
+
+[separar]
+tirar_reverberacao = true
+# Separa a voz principal das de apoio. Desligue em corais, onde ninguém é solista
+separar_principal = true
+modelo_vocal = "vocals_mel_band_roformer.ckpt"
+modelo_reverberacao = "dereverb_mel_band_roformer_anvuew_sdr_19.1729.ckpt"
+modelo_principal = "mel_band_roformer_karaoke_aufr33_viperx_sdr_10.1956.ckpt"
